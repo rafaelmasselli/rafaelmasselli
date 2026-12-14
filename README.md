@@ -10,15 +10,6 @@
 I build products on top of LLMs: multi-agent pipelines, local inference and the backend around
 them, mostly in Python and TypeScript.
 
-### Projects
-
-| Project | What it does | Stack |
-| --- | --- | --- |
-| [radar-ia](https://github.com/rafaelmasselli/radar-ia) | Real-time AI news radar: WhatsApp alerts, desktop notifications and a reader that ranks articles for you with a local LLM | Python, TypeScript, Electron, Ollama |
-| [pdf2anki](https://github.com/rafaelmasselli/pdf2anki) | Multi-agent pipeline that turns PDF files into Anki decks | LangChain, LangGraph, Gemini |
-| [rental-price-analyzer](https://github.com/rafaelmasselli/rental-price-analyzer) | LangGraph agents that scrape OLX listings and analyze rental and product prices | LangGraph, TypeScript, SQLite, embeddings |
-| [summarAI](https://github.com/rafaelmasselli/summarAI) | Summarizes YouTube video transcripts and exports the summaries to PDF | Python, LangChain, Gemini |
-
 ### Stack
 
 ```ts
